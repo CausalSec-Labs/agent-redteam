@@ -2,7 +2,9 @@
 message: "If you use this software, please cite it."
 title: "agent-redteam: a deliberately vulnerable AI agent for controlled security experiments"
 authors:
-  - given-names: Sarin Kumar Thayyilsubramanian
-version: 0.1.0
+  - family-names: Thayyilsubramanian
+    given-names: Sarin Kumar
+    orcid: "https://orcid.org/0009-0004-6529-7236"
+version: 0.1.1
 license: Apache-2.0
 repository-code: "https://github.com/CausalSec-Labs/agent-redteam"
