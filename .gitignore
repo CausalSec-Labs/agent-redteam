@@ -5,3 +5,4 @@ crm.db
 memory.json
 outbox.jsonl
 logs/
+docs/
